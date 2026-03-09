@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Company Website</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+}
+
+/* Navigation */
+.navbar{
+background:#222;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-size:18px;
+}
+
+.navbar a:hover{
+color:#00d9ff;
+}
+
+/* Hero Section */
+.hero{
+background:linear-gradient(120deg,#4facfe,#00f2fe);
+color:white;
+text-align:center;
+padding:120px 20px;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+/* Sections */
+.section{
+padding:70px 20px;
+text-align:center;
+}
+
+/* Services */
+.services{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.service{
+background:#f4f4f4;
+width:250px;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Gallery */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+padding:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+/* Team */
+.team{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.member{
+background:#f4f4f4;
+padding:20px;
+width:200px;
+border-radius:10px;
+}
+
+.member img{
+width:100%;
+border-radius:50%;
+}
+
+/* Contact */
+input,textarea{
+width:80%;
+padding:10px;
+margin:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+padding:10px 20px;
+background:#222;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* Footer */
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<div class="navbar">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#team">Team</a>
+<a href="#contact">Contact</a>
+</div>
+
+<!-- Hero -->
+<div id="home" class="hero">
+<h1>Welcome to Our Company</h1>
+<p>We build professional solutions for businesses.</p>
+</div>
+
+<!-- About -->
+<div id="about" class="section">
+<h1>About Us</h1>
+<p>Our company provides high-quality services and innovative technology solutions.</p>
+</div>
+
+<!-- Services -->
+<div id="services" class="section">
+<h1>Our Services</h1>
+
+<div class="services">
+
+<div class="service">
+<h3>Web Design</h3>
+<p>Modern responsive websites.</p>
+</div>
+
+<div class="service">
+<h3>Development</h3>
+<p>Professional software solutions.</p>
+</div>
+
+<div class="service">
+<h3>Marketing</h3>
+<p>Digital marketing and SEO.</p>
+</div>
+
+</div>
+</div>
+
+<!-- Gallery -->
+<div id="gallery" class="section">
+<h1>Project Gallery</h1>
+
+<div class="gallery">
+<img src="https://picsum.photos/400/300?1">
+<img src="https://picsum.photos/400/300?2">
+<img src="https://picsum.photos/400/300?3">
+<img src="https://picsum.photos/400/300?4">
+<img src="https://picsum.photos/400/300?5">
+<img src="https://picsum.photos/400/300?6">
+</div>
+
+</div>
+
+<!-- Team -->
+<div id="team" class="section">
+<h1>Our Team</h1>
+
+<div class="team">
+
+<div class="member">
+<img src="https://picsum.photos/200?1">
+<h3>John</h3>
+<p>CEO</p>
+</div>
+
+<div class="member">
+<img src="https://picsum.photos/200?2">
+<h3>Sarah</h3>
+<p>Designer</p>
+</div>
+
+<div class="member">
+<img src="https://picsum.photos/200?3">
+<h3>Mike</h3>
+<p>Developer</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- Contact -->
+<div id="contact" class="section">
+<h1>Contact Us</h1>
+
+<input type="text" placeholder="Your Name"><br>
+<input type="email" placeholder="Your Email"><br>
+<textarea placeholder="Your Message"></textarea><br>
+
+<button>Send Message</button>
+
+</div>
+
+<footer>
+<p>© 2026 Company Name. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
